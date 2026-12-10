@@ -1,0 +1,118 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Design tokens (RGB triplets so Tailwind opacity modifiers work) */
+:root,
+[data-theme="dark"] {
+  --page: 10 14 23;
+  --card: 17 23 36;
+  --elevated: 24 32 50;
+  --line: 36 46 68;
+  --accent: 96 165 250;
+  --accent2: 52 211 153;
+  --hl: 250 204 21;
+  --ink: 243 246 251;
+  --soft: 163 174 194;
+  --mute: 112 124 148;
+}
+
+[data-theme="light"] {
+  --page: 246 247 251;
+  --card: 255 255 255;
+  --elevated: 240 243 250;
+  --line: 224 229 240;
+  --accent: 37 99 235;
+  --accent2: 5 150 105;
+  --hl: 250 204 21;
+  --ink: 15 23 42;
+  --soft: 71 85 105;
+  --mute: 100 116 139;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 88px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  @apply bg-page font-sans text-ink antialiased;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgb(var(--accent) / 0.3);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+
+  .section {
+    @apply py-20 sm:py-28;
+  }
+
+  .eyebrow {
+    @apply mb-4 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.18em] text-accent;
+  }
+  .eyebrow::before {
+    content: "";
+    @apply h-px w-6 bg-accent;
+  }
+
+  .h2 {
+    @apply text-3xl font-bold leading-tight tracking-tight sm:text-4xl md:text-5xl;
+  }
+
+  .lead {
+    @apply mt-4 max-w-2xl text-base leading-relaxed text-soft sm:text-lg;
+  }
+
+  .card {
+    @apply rounded-2xl border border-line bg-card;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-bold no-underline transition-all duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-accent active:scale-95;
+  }
+  .btn-primary {
+    @apply btn bg-accent text-white hover:-translate-y-0.5 hover:shadow-[0_10px_30px_-8px_rgb(var(--accent)/0.7)];
+  }
+  .btn-ghost {
+    @apply btn border border-line bg-card/60 text-ink backdrop-blur hover:-translate-y-0.5 hover:border-accent hover:text-accent;
+  }
+
+  .tag {
+    @apply inline-flex items-center rounded-full border border-line bg-elevated px-3 py-1 text-xs font-semibold text-soft;
+  }
+
+  /* Highlighted word, like the reference's ==marked== text */
+  .mark-hl {
+    background: linear-gradient(transparent 62%, rgb(var(--hl) / 0.45) 62%);
+    @apply px-0.5 text-ink;
+  }
+
+  .grid-bg {
+    background-image: linear-gradient(rgb(var(--line) / 0.5) 1px, transparent 1px),
+      linear-gradient(90deg, rgb(var(--line) / 0.5) 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, #000 30%, transparent 75%);
+    -webkit-mask-image: radial-gradient(ellipse 70% 60% at 50% 30%, #000 30%, transparent 75%);
+  }
+}

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- Paint the right background before any CSS/JS loads, and apply the saved theme without a flash -->
+    <style>
+      html { background: #0a0e17; color-scheme: dark; }
+      html[data-theme="light"] { background: #f6f7fb; color-scheme: light; }
+    </style>
+    <script>
+      try {
+        var t = localStorage.getItem("theme");
+        if (t !== "light" && t !== "dark") {
+          t = window.matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark";
+        }
+        document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    </script>
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+
+    <!-- LCP image: the hero portrait -->
+    <link rel="preload" as="image" href="/hero.webp" type="image/webp" fetchpriority="high" />
+
+    <!-- Fonts: non-blocking, swap -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Yellowtail&display=swap"
+      media="print"
+      onload="this.media='all'"
+    />
+    <noscript>
+      <link
+        rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Yellowtail&display=swap"
+      />
+    </noscript>
+
+    <!-- Primary SEO -->
+    <title>__SITE_TITLE__</title>
+    <meta name="description" content="__SITE_DESCRIPTION__" />
+    <meta name="author" content="Mohamed Abayazid" />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="__SITE_URL__/" />
+    <meta name="theme-color" content="#0a0e17" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="__SITE_TITLE__" />
+    <meta property="og:description" content="__SITE_DESCRIPTION__" />
+    <meta property="og:image" content="__SITE_URL__/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:url" content="__SITE_URL__/" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:site_name" content="Mohamed Abayazid" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="__SITE_TITLE__" />
+    <meta name="twitter:description" content="__SITE_DESCRIPTION__" />
+    <meta name="twitter:image" content="__SITE_URL__/og-image.png" />
+
+    <!-- Structured data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "__SITE_URL__/#person",
+            "name": "Mohamed Abayazid",
+            "jobTitle": "Front-End Developer & SEO Specialist",
+            "url": "__SITE_URL__/",
+            "image": "__SITE_URL__/hero.webp",
+            "sameAs": [
+              "https://github.com/devmohamedaba",
+              "https://www.linkedin.com/in/mohamed-abayazid-730b91357/"
+            ],
+            "knowsAbout": ["React", "TypeScript", "Tailwind CSS", "Technical SEO", "Core Web Vitals", "Arabic RTL websites"]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "__SITE_URL__/#website",
+            "name": "Mohamed Abayazid Portfolio",
+            "url": "__SITE_URL__/",
+            "inLanguage": "en",
+            "publisher": { "@id": "__SITE_URL__/#person" }
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <!-- Minimal pre-render shell: visible to crawlers and before JS boots -->
+      <main style="max-width:720px;margin:0 auto;padding:96px 24px;font-family:system-ui,sans-serif;color:#a3aec2">
+        <h1 style="color:#f3f6fb;font-size:2rem;margin:0 0 12px">Mohamed Abayazid — Front-End Developer &amp; SEO Specialist</h1>
+        <p>I build fast, SEO-first websites with React, TypeScript and Tailwind CSS, including bilingual Arabic/English products.</p>
+      </main>
+    </div>
+    <noscript>
+      <p style="text-align:center;padding:24px;font-family:system-ui,sans-serif">This portfolio works best with JavaScript enabled.</p>
+    </noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
