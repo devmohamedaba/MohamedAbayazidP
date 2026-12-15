@@ -21,11 +21,6 @@ export default function Hero() {
   return (
     <section className="relative overflow-hidden pt-28 sm:pt-36" aria-labelledby="hero-title">
       <div className="grid-bg pointer-events-none absolute inset-0" aria-hidden="true" />
-      <div
-        className="pointer-events-none absolute -top-40 left-1/2 h-[480px] w-[720px] -translate-x-1/2 rounded-full opacity-30 blur-3xl"
-        style={{ background: "radial-gradient(closest-side, rgb(var(--accent)), transparent)" }}
-        aria-hidden="true"
-      />
 
       <div className="container-x relative grid items-center gap-12 lg:grid-cols-[1.15fr_0.85fr]">
         <div>
@@ -66,11 +61,6 @@ export default function Hero() {
         </div>
 
         <motion.div {...fade(0.2)} className="relative mx-auto w-full max-w-sm">
-          <div
-            className="absolute -inset-4 rounded-[2.2rem] opacity-60 blur-2xl"
-            style={{ background: "linear-gradient(135deg, rgb(var(--accent) / .5), rgb(var(--accent2) / .35))" }}
-            aria-hidden="true"
-          />
           <div className="card relative overflow-hidden rounded-[2rem] p-2">
             <img
               src="/hero.webp"

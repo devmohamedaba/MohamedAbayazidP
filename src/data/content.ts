@@ -170,17 +170,3 @@ export const credentials: Credential[] = [
   },
 ];
 
-export const marquee = [
-  "Technical SEO",
-  "React",
-  "Core Web Vitals",
-  "TypeScript",
-  "Structured Data",
-  "Arabic RTL",
-  "Keyword Research",
-  "Tailwind CSS",
-  "Site Speed",
-  "Local SEO",
-  "Search Console",
-  "Accessibility",
-];

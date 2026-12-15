@@ -26,13 +26,18 @@ export default {
           from: { transform: "translateX(0)" },
           to: { transform: "translateX(-100%)" },
         },
+        "marquee-reverse": {
+          from: { transform: "translateX(-100%)" },
+          to: { transform: "translateX(0)" },
+        },
         float: {
           "0%,100%": { transform: "translateY(0)" },
           "50%": { transform: "translateY(-10px)" },
         },
       },
       animation: {
-        marquee: "marquee 45s linear infinite",
+        marquee: "marquee 60s linear infinite",
+        "marquee-reverse": "marquee-reverse 70s linear infinite",
         float: "float 6s ease-in-out infinite",
         "float-slow": "float 8s ease-in-out -2s infinite",
         "spin-medium": "spin 4s linear infinite",
