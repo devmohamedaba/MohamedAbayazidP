@@ -42,7 +42,7 @@ export default function Hero() {
             {...fade(0.08)}
             className="text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl md:text-6xl"
           >
-            They search. They ask AI. They find <span className="mark-hl">you</span>.
+            Mohamed <span className="mark-hl">Abayazid</span>.
           </motion.h1>
 
           <motion.p {...fade(0.16)} className="lead">
