@@ -170,14 +170,6 @@ export const credentials: Credential[] = [
   },
 ];
 
-export const skillGroups: { name: string; items: string[] }[] = [
-  { name: "Front-end", items: ["React", "TypeScript", "JavaScript", "Tailwind CSS", "HTML", "CSS", "Sass", "Vite", "Next.js"] },
-  { name: "Motion", items: ["Framer Motion", "GSAP"] },
-  { name: "SEO & analytics", items: ["Search Console", "Google Analytics", "SEMrush", "Ahrefs", "Screaming Frog"] },
-  { name: "Performance", items: ["Lighthouse", "PageSpeed Insights", "GTmetrix", "Core Web Vitals"] },
-  { name: "Workflow", items: ["Git & GitHub", "Vercel", "Netlify", "JSON-LD"] },
-];
-
 export const marquee = [
   "Technical SEO",
   "React",

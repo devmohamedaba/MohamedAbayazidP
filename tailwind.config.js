@@ -35,6 +35,7 @@ export default {
         marquee: "marquee 45s linear infinite",
         float: "float 6s ease-in-out infinite",
         "float-slow": "float 8s ease-in-out -2s infinite",
+        "spin-medium": "spin 4s linear infinite",
       },
     },
   },

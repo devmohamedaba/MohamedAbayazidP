@@ -102,10 +102,11 @@ body {
     @apply inline-flex items-center rounded-full border border-line bg-elevated px-3 py-1 text-xs font-semibold text-soft;
   }
 
-  /* Highlighted word, like the reference's ==marked== text */
+  /* Highlighted word: same blue as the buttons, white text */
   .mark-hl {
-    background: linear-gradient(transparent 62%, rgb(var(--hl) / 0.45) 62%);
-    @apply px-0.5 text-ink;
+    @apply rounded-lg bg-accent px-2 text-white;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
   }
 
   .grid-bg {
