@@ -12,7 +12,7 @@ export default function Logo({ className = "" }: { className?: string }) {
           strokeLinejoin="round"
         />
       </svg>
-      <span className="hidden font-bold tracking-tight sm:inline">Mohamed Abayazid</span>
+      <span className="hidden font-bold tracking-tight sm:inline lg:hidden xl:inline">Mohamed Abayazid</span>
     </span>
   );
 }

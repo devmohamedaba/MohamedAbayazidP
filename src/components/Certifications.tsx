@@ -7,7 +7,7 @@ export default function Certifications() {
     <section id="certifications" className="section">
       <div className="container-x">
         <Reveal>
-          <p className="eyebrow">Proof</p>
+          <p className="eyebrow">Certifications</p>
           <h2 className="h2">Verified training</h2>
           <p className="lead">SEO and AI-driven marketing courses from UC Davis (Coursera), LinkedIn Learning and Udemy.</p>
         </Reveal>

@@ -11,8 +11,8 @@ export default function FeaturedProjects() {
     <section id="projects" className="section">
       <div className="container-x">
         <Reveal>
-          <p className="eyebrow">Case studies</p>
-          <h2 className="h2">Selected work</h2>
+          <p className="eyebrow">Projects</p>
+          <h2 className="h2">Featured Projects</h2>
           <p className="lead">What each project needed, what I built, and how I approached the search side.</p>
         </Reveal>
 

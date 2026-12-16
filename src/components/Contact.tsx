@@ -30,7 +30,7 @@ export default function Contact() {
             />
             <div className="relative grid gap-12 lg:grid-cols-2">
               <div>
-                <p className="eyebrow">Let's talk</p>
+                <p className="eyebrow">Get in Touch</p>
                 <h2 className="h2">
                   Tell me about your <span className="mark-hl">next project</span>.
                 </h2>

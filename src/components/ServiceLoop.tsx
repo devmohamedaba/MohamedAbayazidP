@@ -78,9 +78,9 @@ export default function ServiceLoop() {
     <section id="services" className="section border-y border-line bg-card/40">
       <div className="container-x">
         <Reveal>
-          <p className="eyebrow">What I love to do</p>
+          <p className="eyebrow">What I Do</p>
           <h2 className="h2 max-w-3xl">
-            Not a list, a <span className="mark-hl">loop</span>.
+            Build → Rank → Be cited → <span className="mark-hl">Measure</span>.
           </h2>
           <p className="lead">Each round, what search and AI teach us makes the next one stronger.</p>
         </Reveal>

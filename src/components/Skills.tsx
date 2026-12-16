@@ -73,9 +73,9 @@ export default function Skills() {
     <section id="skills" className="section border-y border-line bg-card/40">
       <div className="container-x">
         <Reveal>
-          <p className="eyebrow">Toolkit</p>
+          <p className="eyebrow">Skills &amp; Tools</p>
           <h2 className="h2">
-            My <span className="mark-hl">skills</span>
+            Technical <span className="mark-hl">Skills</span>
           </h2>
         </Reveal>
 

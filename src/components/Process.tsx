@@ -7,7 +7,7 @@ export default function Process() {
     <section id="process" className="section">
       <div className="container-x">
         <Reveal>
-          <p className="eyebrow">You win, I win</p>
+          <p className="eyebrow">How I Work</p>
           <h2 className="h2 max-w-3xl">
             Two sides, <span className="mark-hl">one result</span>.
           </h2>

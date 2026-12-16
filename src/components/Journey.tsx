@@ -14,9 +14,9 @@ export default function Journey() {
     <section id="journey" className="section">
       <div className="container-x">
         <Reveal>
-          <p className="eyebrow">How I got here</p>
+          <p className="eyebrow">About Me</p>
           <h2 className="h2 max-w-3xl">
-            From building sites to making them <span className="mark-hl">findable</span>.
+            From Developer to <span className="mark-hl">SEO</span>.
           </h2>
           <p className="lead">Five chapters, each one a decision to go deeper.</p>
         </Reveal>

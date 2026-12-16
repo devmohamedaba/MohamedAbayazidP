@@ -47,7 +47,7 @@ export default function Hero() {
 
           <motion.div {...fade(0.24)} className="mt-8 flex flex-wrap gap-3">
             <a href="#journey" className="btn-primary">
-              See how I got here
+              About me
             </a>
             <a href={waLink()} target="_blank" rel="noopener noreferrer" className="btn-ghost">
               <FaWhatsapp /> Let's connect
