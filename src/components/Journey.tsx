@@ -31,12 +31,11 @@ export default function Journey() {
                 style={{ width: `calc((100% - 2.5rem) * ${i / (chapters.length - 1)})` }}
                 aria-hidden="true"
               />
-              <ol className="relative flex list-none justify-between" role="tablist" aria-label="Chapters">
+              <ol className="relative flex list-none justify-between" aria-label="Chapters">
                 {chapters.map((ch, idx) => (
                   <li key={ch.title}>
                     <button
-                      role="tab"
-                      aria-selected={idx === i}
+                      aria-current={idx === i ? "step" : undefined}
                       aria-label={`Chapter ${idx + 1}: ${ch.title}, ${ch.year}`}
                       onClick={() => setI(idx)}
                       className="group flex flex-col items-center gap-2 focus-visible:outline-none"
@@ -56,7 +55,7 @@ export default function Journey() {
             </div>
 
             {/* Chapter body */}
-            <div className="min-h-[300px] p-6 sm:p-12" role="tabpanel" aria-live="polite">
+            <div className="min-h-[300px] p-6 sm:p-12" aria-live="polite">
               <AnimatePresence mode="wait">
                 <motion.div
                   key={i}

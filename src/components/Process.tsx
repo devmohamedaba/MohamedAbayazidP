@@ -14,11 +14,11 @@ export default function Process() {
           <p className="lead">No guesswork. We agree on every step before it starts, and you see the result when it ends.</p>
         </Reveal>
 
-        <ol className="relative mt-14 list-none space-y-6 pl-0">
+        <div className="relative mt-14 space-y-6">
           <div className="absolute bottom-0 left-5 top-0 hidden w-px bg-line md:block" aria-hidden="true" />
           {process.map((p, idx) => (
             <Reveal key={p.n} delay={idx * 0.05}>
-              <li className="relative md:pl-16">
+              <div className="relative md:pl-16">
                 <span className="absolute left-0 top-6 hidden h-10 w-10 items-center justify-center rounded-full border-2 border-accent bg-page text-sm font-bold text-accent md:flex">
                   {p.n}
                 </span>
@@ -41,10 +41,10 @@ export default function Process() {
                     <FaCheckCircle aria-hidden="true" /> Result: {p.result}
                   </p>
                 </div>
-              </li>
+              </div>
             </Reveal>
           ))}
-        </ol>
+        </div>
       </div>
     </section>
   );

@@ -103,7 +103,7 @@ export default function Skills() {
               key={s.name}
               className="card flex h-[100px] flex-col items-center justify-center rounded-xl px-1 shadow-md transition-all duration-300 hover:-translate-y-1 hover:border-accent"
             >
-              {s.icon}
+              <span aria-hidden="true">{s.icon}</span>
               <p className="mt-3 px-1 text-center text-sm font-bold text-accent">{s.title}</p>
             </div>
           ))}
