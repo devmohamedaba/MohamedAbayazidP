@@ -29,20 +29,20 @@ export default function Hero() {
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-accent2 opacity-75" />
               <span className="relative inline-flex h-2 w-2 rounded-full bg-accent2" />
             </span>
-            Available for new projects
+            Open to SEO Specialist / Technical SEO roles
           </motion.p>
 
           <motion.h1
             id="hero-title"
             {...fade(0.08)}
-            className="text-4xl font-bold leading-[1.08] tracking-tight sm:text-5xl md:text-6xl"
+            className="text-4xl font-bold leading-[1.25] tracking-tight sm:text-5xl lg:text-[3.25rem]"
           >
-            Mohamed <span className="mark-hl">Abayazid</span>.
+            Front-End Developer turned <span className="mark-hl">Technical SEO Specialist</span>.
           </motion.h1>
 
           <motion.p {...fade(0.16)} className="lead">
-            I'm Mohamed, a Front-End Developer and SEO Specialist. I build fast React websites and
-            fix what keeps them from being found, including bilingual Arabic/English products.
+            I build the website, then make sure people can find it. Instead of handing fixes to a dev team, I implement
+            structured data, canonical tags and Core Web Vitals directly in React, TypeScript and Tailwind CSS.
           </motion.p>
 
           <motion.div {...fade(0.24)} className="mt-8 flex flex-wrap gap-3">
@@ -61,16 +61,38 @@ export default function Hero() {
         </div>
 
         <motion.div {...fade(0.2)} className="relative mx-auto w-full max-w-sm">
-          <div className="card relative overflow-hidden rounded-[2rem] p-2">
-            <img
-              src="/hero.webp"
-              alt="Mohamed Abayazid, Front-End Developer and SEO Specialist"
-              width={720}
-              height={925}
-              fetchPriority="high"
-              decoding="async"
-              className="aspect-[4/5] w-full rounded-[1.6rem] object-cover"
-            />
+          {/* Two counter-rotating rings (solid arcs outside, dashes inside), clipped to the photo's rectangle */}
+          <div className="relative overflow-hidden rounded-[2.1rem] p-[5px]">
+            <div className="absolute left-1/2 top-1/2 aspect-square w-[170%] -translate-x-1/2 -translate-y-1/2" aria-hidden="true">
+              <div
+                className="h-full w-full animate-ring-cw"
+                style={{
+                  background:
+                    "conic-gradient(rgb(var(--accent)) 0deg 90deg, transparent 90deg 180deg, rgb(var(--accent)) 180deg 270deg, transparent 270deg 360deg)",
+                }}
+              />
+            </div>
+            <div className="relative overflow-hidden rounded-[1.95rem] bg-page p-[5px]">
+              <div className="absolute left-1/2 top-1/2 aspect-square w-[170%] -translate-x-1/2 -translate-y-1/2" aria-hidden="true">
+                <div
+                  className="h-full w-full animate-ring-ccw"
+                  style={{
+                    background: "repeating-conic-gradient(rgb(var(--accent)) 0deg 3deg, transparent 3deg 7deg)",
+                  }}
+                />
+              </div>
+              <div className="relative overflow-hidden rounded-[1.75rem] border-[4px] border-page bg-page">
+                <img
+                  src="/hero.webp"
+                  alt="Mohamed Abayazid, Front-End Developer and SEO Specialist"
+                  width={720}
+                  height={925}
+                  fetchPriority="high"
+                  decoding="async"
+                  className="aspect-[4/5] w-full object-cover"
+                />
+              </div>
+            </div>
           </div>
           <div className="card absolute -bottom-5 -left-3 flex animate-float items-center gap-2 px-4 py-3 text-sm font-bold shadow-xl sm:-left-8">
             <FaStar className="text-hl" aria-hidden="true" />

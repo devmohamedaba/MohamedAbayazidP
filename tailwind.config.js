@@ -26,6 +26,14 @@ export default {
           from: { transform: "translateX(0)" },
           to: { transform: "translateX(-100%)" },
         },
+        "ring-ccw": {
+          from: { transform: "rotate(0deg)" },
+          to: { transform: "rotate(-360deg)" },
+        },
+        "ring-cw": {
+          from: { transform: "rotate(0deg)" },
+          to: { transform: "rotate(360deg)" },
+        },
         "marquee-reverse": {
           from: { transform: "translateX(-100%)" },
           to: { transform: "translateX(0)" },
@@ -41,6 +49,8 @@ export default {
         float: "float 6s ease-in-out infinite",
         "float-slow": "float 8s ease-in-out -2s infinite",
         "spin-medium": "spin 4s linear infinite",
+        "ring-cw": "ring-cw 6s linear infinite",
+        "ring-ccw": "ring-ccw 9s linear infinite",
       },
     },
   },
