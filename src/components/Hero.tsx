@@ -1,5 +1,6 @@
 import { FaDownload, FaStar, FaWhatsapp } from "react-icons/fa";
 import { motion, useReducedMotion } from "framer-motion";
+import { credentials } from "../data/content";
 import { CountUp } from "../lib/motion";
 import { CV_URL, HAS_CV, waLink } from "../lib/site";
 
@@ -7,7 +8,7 @@ const stats = [
   { to: 2, suffix: "+", label: "years building on the web" },
   { to: 10, suffix: "+", label: "shipped projects" },
   { to: 3, suffix: "+", label: "bilingual AR/EN projects" },
-  { to: 5, suffix: "", label: "SEO & AI certifications" },
+  { to: credentials.length, suffix: "", label: "SEO, AI & business certifications" },
 ];
 
 export default function Hero() {

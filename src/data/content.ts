@@ -124,49 +124,97 @@ export const process: ProcessStep[] = [
   },
 ];
 
+export type CredentialGroup = "SEO" | "AI, Automation & Business";
+
 export interface Credential {
   title: string;
   issuer: string;
   date: string;
+  group: CredentialGroup;
   href?: string;
   skills: string[];
 }
 
+// Every entry comes from the LinkedIn certifications list. Newest first inside each group.
 export const credentials: Credential[] = [
   {
     title: "Introduction to Google SEO (Specialization, 3 courses)",
     issuer: "University of California, Davis · Coursera",
     date: "Jun 2026",
+    group: "SEO",
     href: "https://www.coursera.org/account/accomplishments/verify/CBYWDRHUP1F1",
     skills: ["Core Web Vitals", "EEAT", "Rich Results", "Web Analytics"],
+  },
+  {
+    title: "Optimizing a Website for Google Search",
+    issuer: "University of California, Davis · Coursera",
+    date: "Jun 2026",
+    group: "SEO",
+    href: "https://www.coursera.org/account/accomplishments/records/UWNQU3GULERR",
+    skills: ["SEO Audits", "Keyword Research", "Site Structure", "Content Optimization"],
+  },
+  {
+    title: "Google SEO Fundamentals",
+    issuer: "University of California, Davis · Coursera",
+    date: "Jun 2026",
+    group: "SEO",
+    href: "https://www.coursera.org/account/accomplishments/records/LE5HW5LS76P7",
+    skills: ["On-Page SEO", "Off-Page SEO", "Technical SEO", "Search Intent"],
   },
   {
     title: "SEO Foundations",
     issuer: "NASBA · LinkedIn Learning",
     date: "Feb 2026",
-    href: "https://www.linkedin.com/in/mohamed-abayazid-730b91357/",
+    group: "SEO",
+    href: "https://www.linkedin.com/learning/seo-foundations-14828080/",
     skills: ["Keyword Research", "Link Building", "Local & Mobile SEO"],
   },
   {
     title: "Technical SEO",
     issuer: "LinkedIn Learning",
     date: "Feb 2025",
-    href: "https://www.linkedin.com/in/mohamed-abayazid-730b91357/",
+    group: "SEO",
+    href: "https://www.linkedin.com/learning/technical-seo-24379762/",
     skills: ["Crawling & Indexing", "Schema Markup", "Site Speed", "SEO Audits"],
-  },
-  {
-    title: "AI For Startups",
-    issuer: "Udemy",
-    date: "Jun 2025",
-    href: "https://www.udemy.com/certificate/UC-a67da7f8-6b1b-4010-9a0c-b1f15537493c/",
-    skills: ["AI-Driven Marketing", "Keyword Analysis", "AI Content Tools"],
   },
   {
     title: "AI Automation Kickstart",
     issuer: "Udemy",
     date: "Jul 2025",
+    group: "AI, Automation & Business",
     href: "https://www.udemy.com/certificate/UC-d3e6b0c8-2ade-4e30-801e-e4e3be53abc6/",
     skills: ["Workflow Automation", "Zapier", "Make"],
   },
+  {
+    title: "Marketing Automation: How to Build a Successful Campaign",
+    issuer: "Madecraft · LinkedIn Learning",
+    date: "Jul 2025",
+    group: "AI, Automation & Business",
+    href: "https://www.linkedin.com/learning/marketing-automation-how-to-build-a-successful-campaign/",
+    skills: ["Marketing Automation", "Marketing Campaigns", "Lead Generation"],
+  },
+  {
+    title: "AI For Startups",
+    issuer: "Udemy",
+    date: "Jun 2025",
+    group: "AI, Automation & Business",
+    href: "https://www.udemy.com/certificate/UC-a67da7f8-6b1b-4010-9a0c-b1f15537493c/",
+    skills: ["AI-Driven Marketing", "Keyword Analysis", "AI Content Tools"],
+  },
+  {
+    title: "Automate Your Workflows with Generative AI",
+    issuer: "PMI Educational Foundation · LinkedIn Learning",
+    date: "Jun 2025",
+    group: "AI, Automation & Business",
+    href: "https://www.linkedin.com/learning/automate-your-workflows-with-generative-ai/",
+    skills: ["Workflow Automation", "Generative AI Tools"],
+  },
+  {
+    title: "SAP Financials Essential Training",
+    issuer: "NASBA · LinkedIn Learning",
+    date: "Apr 2025",
+    group: "AI, Automation & Business",
+    href: "https://www.linkedin.com/learning/sap-financials-essential-training-2022/",
+    skills: ["SAP ERP", "SAP FI"],
+  },
 ];
-
