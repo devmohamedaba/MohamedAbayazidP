@@ -3,35 +3,36 @@
 @tailwind utilities;
 
 /* Design tokens (RGB triplets so Tailwind opacity modifiers work) */
-/* Refined blue: deep cobalt-navy on cool paper (light) / soft steel blue on ink navy (dark), muted teal secondary.
+/* Palette drawn from the hero photo: amber rim-light on the skin, deep green in the shadows, black ground.
+   Dark: amber on forest-black. Light: bronze on warm cream with forest-green secondary.
    --on-accent is the text color placed ON accent surfaces. */
 :root,
 [data-theme="dark"] {
-  --page: 11 16 26;
-  --card: 17 24 38;
-  --elevated: 25 34 52;
-  --line: 38 49 70;
-  --accent: 124 166 224;
-  --accent2: 111 184 182;
-  --hl: 160 190 235;
-  --ink: 238 242 248;
-  --soft: 160 172 192;
-  --mute: 114 126 148;
-  --on-accent: 10 18 34;
+  --page: 13 16 13;
+  --card: 20 24 19;
+  --elevated: 29 34 27;
+  --line: 46 53 43;
+  --accent: 226 163 78;
+  --accent2: 134 170 138;
+  --hl: 236 190 120;
+  --ink: 243 241 232;
+  --soft: 178 182 168;
+  --mute: 136 142 128;
+  --on-accent: 24 16 6;
 }
 
 [data-theme="light"] {
-  --page: 244 246 249;
-  --card: 255 255 255;
-  --elevated: 236 240 245;
-  --line: 217 224 234;
-  --accent: 30 64 124;
-  --accent2: 31 111 120;
-  --hl: 40 78 145;
-  --ink: 16 24 40;
-  --soft: 64 76 96;
-  --mute: 96 108 128;
-  --on-accent: 255 255 255;
+  --page: 247 244 236;
+  --card: 252 250 244;
+  --elevated: 239 235 224;
+  --line: 223 217 202;
+  --accent: 154 82 22;
+  --accent2: 47 82 60;
+  --hl: 170 92 28;
+  --ink: 24 28 22;
+  --soft: 74 80 68;
+  --mute: 104 110 96;
+  --on-accent: 255 251 244;
 }
 
 html {
