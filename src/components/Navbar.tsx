@@ -37,7 +37,7 @@ export default function Navbar() {
     >
       <a
         href="#main"
-        className="absolute left-4 top-2 -translate-y-24 rounded-full bg-accent px-4 py-2 text-sm font-bold text-white focus:translate-y-0"
+        className="absolute left-4 top-2 -translate-y-24 rounded-full bg-accent px-4 py-2 text-sm font-bold text-onaccent focus:translate-y-0"
       >
         Skip to content
       </a>

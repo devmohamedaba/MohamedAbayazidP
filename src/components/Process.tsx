@@ -24,7 +24,7 @@ export default function Process() {
                 </span>
                 <div className="card p-6 sm:p-8">
                   <h3 className="flex items-center gap-3 text-xl font-bold">
-                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-accent text-sm text-white md:hidden">{p.n}</span>
+                    <span className="flex h-8 w-8 items-center justify-center rounded-full bg-accent text-sm text-onaccent md:hidden">{p.n}</span>
                     {p.title}
                   </h3>
                   <div className="mt-5 grid gap-4 md:grid-cols-2">

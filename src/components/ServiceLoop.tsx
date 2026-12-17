@@ -101,10 +101,10 @@ export default function ServiceLoop() {
                   aria-selected={idx === i}
                   onClick={() => setI(idx)}
                   className={`flex shrink-0 items-center gap-3 rounded-xl px-4 py-3 text-left text-sm font-bold transition ${
-                    idx === i ? "bg-accent text-white" : "text-soft hover:bg-elevated hover:text-ink"
+                    idx === i ? "bg-accent text-onaccent" : "text-soft hover:bg-elevated hover:text-ink"
                   }`}
                 >
-                  <span className={`flex h-7 w-7 items-center justify-center rounded-full text-xs ${idx === i ? "bg-white/20" : "bg-elevated"}`}>
+                  <span className={`flex h-7 w-7 items-center justify-center rounded-full text-xs ${idx === i ? "bg-black/15" : "bg-elevated"}`}>
                     {String(idx + 1).padStart(2, "0")}
                   </span>
                   {l.label}

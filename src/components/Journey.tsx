@@ -42,7 +42,7 @@ export default function Journey() {
                     >
                       <span
                         className={`flex h-9 w-9 items-center justify-center rounded-full border-2 text-xs font-bold transition-all duration-300 group-focus-visible:ring-2 group-focus-visible:ring-accent ${
-                          idx <= i ? "border-accent bg-accent text-white" : "border-line bg-card text-mute group-hover:border-accent"
+                          idx <= i ? "border-accent bg-accent text-onaccent" : "border-line bg-card text-mute group-hover:border-accent"
                         } ${idx === i ? "scale-110" : ""}`}
                       >
                         {idx + 1}

@@ -35,7 +35,7 @@ export default function ProjectsPage() {
             onClick={() => setF(x)}
             aria-pressed={f === x}
             className={`rounded-full border px-5 py-2 text-sm font-bold transition ${
-              f === x ? "border-accent bg-accent text-white" : "border-line bg-card text-soft hover:border-accent hover:text-accent"
+              f === x ? "border-accent bg-accent text-onaccent" : "border-line bg-card text-soft hover:border-accent hover:text-accent"
             }`}
           >
             {x}

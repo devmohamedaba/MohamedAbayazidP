@@ -16,6 +16,7 @@ export default {
         ink: c("ink"),
         soft: c("soft"),
         mute: c("mute"),
+        onaccent: c("on-accent"),
       },
       fontFamily: {
         sans: ['"Space Grotesk"', "ui-sans-serif", "system-ui", "-apple-system", "Segoe UI", "sans-serif"],

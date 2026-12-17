@@ -6,7 +6,7 @@ export default function Logo({ className = "" }: { className?: string }) {
         <path
           d="M9 28V13l7 9 7-9v15M27 13h4m-4 7h4m-4 8h4"
           fill="none"
-          stroke="#fff"
+          stroke="rgb(var(--on-accent))"
           strokeWidth="2.6"
           strokeLinecap="round"
           strokeLinejoin="round"

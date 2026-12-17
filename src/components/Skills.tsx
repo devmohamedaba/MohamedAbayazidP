@@ -51,7 +51,7 @@ const skills: { name: string; title: string; category: string; icon: ReactNode }
   { name: "Bootstrap", title: "Bootstrap", category: "Styling", icon: <FaBootstrap className={`text-4xl text-purple-600 ${pulse}`} /> },
   { name: "Tailwind", title: "Tailwind CSS", category: "Styling", icon: <SiTailwindcss className={`text-4xl text-cyan-500 ${pulse}`} /> },
   { name: "Vite", title: "Vite", category: "Tools", icon: <SiVite className={`text-4xl text-yellow-600 ${pulse}`} /> },
-  // text-ink follows the theme (the old site used text-white, which disappears in light mode)
+  // text-ink follows the theme (the old site used text-onaccent, which disappears in light mode)
   { name: "Next", title: "Next", category: "Frameworks", icon: <SiNextdotjs className={`text-4xl text-ink ${pulse}`} /> },
   { name: "GitHub", title: "GitHub", category: "Tools", icon: <FaGithub className={`text-4xl text-ink ${pulse}`} /> },
   { name: "Framer Motion", title: "Framer Motion", category: "Animation", icon: <SiFramer className={`text-4xl text-pink-500 ${pulse}`} /> },
@@ -87,7 +87,7 @@ export default function Skills() {
               aria-pressed={selected === c.name}
               className={`flex items-center justify-center gap-2 rounded-xl border-2 p-2.5 text-sm font-bold transition-all duration-300 ${
                 selected === c.name
-                  ? "border-accent bg-accent text-white shadow-[0_0_11px_rgb(var(--accent)/0.6)]"
+                  ? "border-accent bg-accent text-onaccent shadow-[0_0_11px_rgb(var(--accent)/0.6)]"
                   : "border-line bg-card text-soft hover:border-accent hover:text-accent"
               }`}
             >
