@@ -1,3 +1,5 @@
+export type ProjectCategory = "Web Development" | "SEO Case Studies";
+
 export interface ProjectItem {
   title: string;
   href: string;
@@ -6,11 +8,12 @@ export interface ProjectItem {
   description: string;
   tools: string[];
   features: string[];
-  category: "Web Development" | "SEO";
+  category: ProjectCategory;
   featured?: boolean;
 }
 
 export const projects: ProjectItem[] = [
+  // ---------- Web Development ----------
   {
     title: "Lahazat Moments (لحظات نفسية)",
     href: "https://lahazatmoments.vercel.app/",
@@ -28,6 +31,85 @@ export const projects: ProjectItem[] = [
     featured: true,
   },
   {
+    title: "Mind Space (مساحة نفسية)",
+    href: "https://mind-space.vercel.app/",
+    img: "/projects/mindspace.webp",
+    description:
+      "An Arabic RTL mental health website with specialists, articles and an FAQ, in a calm sage-and-ivory palette with dark mode.",
+    tools: ["React", "Vite", "Tailwind", "Google Sheets CMS"],
+    features: [
+      "Admin dashboard to manage articles through Google Sheets",
+      "Prerendered pages, sitemap.xml and robots.txt generated at build",
+      "Dark mode and the Alexandria Arabic font",
+    ],
+    category: "Web Development",
+  },
+  {
+    title: "FalaFilo Portfolio",
+    href: "https://falafilo-portfolio.vercel.app/",
+    img: "/projects/falafilo.webp",
+    description:
+      "A bilingual (Arabic/English) personal site for a fitness coach in Qatar, with training programs, articles and an FAQ.",
+    tools: ["React", "TypeScript", "Tailwind", "Vite"],
+    features: [
+      "Arabic-first RTL layout with an English version",
+      "Every page prerendered to static HTML for search",
+      "Content, articles and SEO text kept in typed data files",
+    ],
+    category: "Web Development",
+  },
+  {
+    title: "Al-Salihat Al-Abrar Academy (أكاديمية الصالحات الأبرار)",
+    href: "#",
+    description:
+      "An Arabic RTL website for a Quran-teaching academy, with a gold-and-emerald palette and a custom logo.",
+    tools: ["React", "Vite", "Tailwind", "React Router"],
+    features: [
+      "RTL layout and a custom logo",
+      "JSON-LD structured data, sitemap and robots.txt",
+      "Open Graph tags for link previews",
+    ],
+    category: "Web Development",
+  },
+  {
+    title: "HomeWithEsraa",
+    href: "https://homewithesraa.vercel.app/",
+    description: "A live website from my GitHub projects. Its technical SEO audit and canonical fix are documented in the case studies below.",
+    tools: ["Web Development", "Vercel"],
+    features: ["Hosted on Vercel", "Google Search Console set up and verified"],
+    category: "Web Development",
+  },
+  {
+    title: "Home-Tech",
+    href: "https://hometech25.netlify.app/",
+    img: "/projects/hometech.webp",
+    description:
+      "Modern landing page for a tech brand, focused on performance, clarity and responsive UI across devices.",
+    tools: ["HTML", "CSS", "JavaScript"],
+    features: ["Fully responsive layout", "Fast loading", "Clean UI structure"],
+    category: "Web Development",
+  },
+  {
+    title: "Weather App",
+    href: "https://weatherapptest24.netlify.app/",
+    img: "/projects/weatherapp.webp",
+    description: "A weather app that shows the current conditions for a city, with an Arabic/English switch.",
+    tools: ["React", "Material UI", "i18next", "OpenWeather API"],
+    features: ["Live data from the OpenWeather API", "Arabic (RTL) and English interface", "Current, minimum and maximum temperature"],
+    category: "Web Development",
+  },
+  {
+    title: "To-Do List",
+    href: "https://to-do-list-app24.netlify.app/",
+    img: "/projects/todoapp.webp",
+    description: "A task manager to add, edit, complete and delete tasks, with All, Done and Pending filters.",
+    tools: ["React", "Material UI", "Context API"],
+    features: ["Reducer-based state management", "Filter by All, Done or Pending", "Saved in the browser (localStorage)"],
+    category: "Web Development",
+  },
+
+  // ---------- SEO Case Studies ----------
+  {
     title: "Lahazat Moments: SEO Implementation",
     href: "https://lahazatmoments.vercel.app/",
     description:
@@ -38,7 +120,7 @@ export const projects: ProjectItem[] = [
       "Per-article meta generation with react-helmet-async",
       "Bilingual hreflang setup for Arabic/English content",
     ],
-    category: "SEO",
+    category: "SEO Case Studies",
     featured: true,
   },
   {
@@ -52,7 +134,7 @@ export const projects: ProjectItem[] = [
       "Google Search Console setup and verification",
       "On-page metadata and indexing improvements",
     ],
-    category: "SEO",
+    category: "SEO Case Studies",
     featured: true,
   },
   {
@@ -66,7 +148,7 @@ export const projects: ProjectItem[] = [
       "Sitemap.xml and robots.txt implementation",
       "Core Web Vitals recommendations",
     ],
-    category: "SEO",
+    category: "SEO Case Studies",
   },
   {
     title: "Keyword & Competitor Research",
@@ -79,69 +161,6 @@ export const projects: ProjectItem[] = [
       "Search intent mapping for content planning",
       "Backlink profile monitoring",
     ],
-    category: "SEO",
-  },
-  {
-    title: "Home-Tech",
-    href: "https://hometech25.netlify.app/",
-    img: "/projects/hometech.webp",
-    description:
-      "Modern landing page for a tech brand, focused on performance, clarity and responsive UI across devices.",
-    tools: ["HTML", "CSS", "JavaScript"],
-    features: ["Fully responsive layout", "Fast loading", "Clean UI structure"],
-    category: "Web Development",
-  },
-  {
-    title: "To-Do-List App",
-    href: "https://to-do-list-app24.netlify.app/",
-    img: "/projects/todoapp.webp",
-    description: "Task management app that helps users organize daily tasks with a simple, intuitive interface.",
-    tools: ["React", "TypeScript", "Tailwind"],
-    features: ["Add / delete tasks", "Local state management", "Responsive design"],
-    category: "Web Development",
-  },
-  {
-    title: "Weather App",
-    href: "https://weatherapptest24.netlify.app/",
-    img: "/projects/weatherapp.webp",
-    description: "Real-time weather application with forecasts based on city search.",
-    tools: ["JavaScript", "API", "CSS"],
-    features: ["Live weather data", "City search support", "Dynamic UI updates"],
-    category: "Web Development",
-  },
-  {
-    title: "FalaFilo Gym",
-    href: "https://devmohamedaba.github.io/FalaFilo-GYM/",
-    img: "/projects/falafilo.webp",
-    description: "Gym landing page designed to attract clients and present services in a modern layout.",
-    tools: ["HTML", "CSS", "JavaScript"],
-    features: ["Hero section with CTA", "Services showcase", "Mobile friendly"],
-    category: "Web Development",
-  },
-  {
-    title: "Dashboard UI",
-    href: "https://devmohamedaba.github.io/Mohamed-Dashboard/",
-    img: "/projects/dashboard.webp",
-    description: "Admin dashboard interface for managing data and analytics with structured UI components.",
-    tools: ["HTML", "CSS", "JavaScript"],
-    features: ["Dashboard layout", "Data visualization sections", "Sidebar navigation"],
-    category: "Web Development",
-  },
-  {
-    title: "Hammer Tech",
-    href: "https://devmohamedaba.github.io/Hammer-Tech/",
-    img: "/projects/hammer-tech.webp",
-    description: "Technology company landing page with strong branding and product presentation.",
-    tools: ["HTML", "CSS", "JavaScript"],
-    features: ["Modern hero section", "Services presentation", "Responsive layout"],
-    category: "Web Development",
-  },
-  {
-    title: "To-Do Classic",
-    href: "https://devmohamedaba.github.io/To-Do-List/",
-    description: "Classic task management app built with simple logic and a clean interface.",
-    tools: ["HTML", "CSS", "JavaScript"],
-    features: ["Task add/remove system", "Simple UI", "Lightweight design"],
-    category: "Web Development",
+    category: "SEO Case Studies",
   },
 ];

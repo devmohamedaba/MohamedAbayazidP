@@ -5,7 +5,7 @@ import Seo, { breadcrumb } from "../components/Seo";
 import ProjectCard from "../components/ProjectCard";
 import { projects } from "../data/projects";
 
-const filters = ["All", "Web Development", "SEO"] as const;
+const filters = ["All", "Web Development", "SEO Case Studies"] as const;
 
 export default function ProjectsPage() {
   const [f, setF] = useState<(typeof filters)[number]>("All");
@@ -26,7 +26,7 @@ export default function ProjectsPage() {
         <FaArrowLeft /> Back to home
       </Link>
       <h1 className="h2">All projects</h1>
-      <p className="lead">Web development and technical SEO work, from landing pages to a bilingual platform.</p>
+      <p className="lead">Websites I built, and technical SEO case studies from real projects.</p>
 
       <div className="mt-8 flex flex-wrap gap-2" role="group" aria-label="Filter projects">
         {filters.map((x) => (
