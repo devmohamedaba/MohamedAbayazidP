@@ -30,32 +30,32 @@ interface Item {
 
 // Row 1: the SEO topics, ordered from discovery to measurement.
 const seoRow: Item[] = [
-  { label: "Search", icon: <FaSearch />, color: "text-blue-400" },
-  { label: "Ranking", icon: <FaChartLine />, color: "text-emerald-400" },
-  { label: "Keywords", icon: <FaKey />, color: "text-amber-400" },
-  { label: "Optimization", icon: <FaSlidersH />, color: "text-purple-400" },
-  { label: "Backlinks", icon: <FaLink />, color: "text-pink-400" },
-  { label: "On-Page SEO", icon: <FaFileAlt />, color: "text-cyan-400" },
-  { label: "Off-Page SEO", icon: <FaShareAlt />, color: "text-orange-400" },
-  { label: "Technical SEO", icon: <FaCogs />, color: "text-red-400" },
-  { label: "Local SEO", icon: <FaMapMarkerAlt />, color: "text-lime-400" },
-  { label: "Content SEO", icon: <FaFeatherAlt />, color: "text-sky-400" },
-  { label: "Mobile SEO", icon: <FaMobileAlt />, color: "text-indigo-400" },
-  { label: "Site Speed", icon: <FaTachometerAlt />, color: "text-fuchsia-400" },
-  { label: "Analytics", icon: <FaChartBar />, color: "text-teal-400" },
+  { label: "Search", icon: <FaSearch />, color: "text-accent" },
+  { label: "Ranking", icon: <FaChartLine />, color: "text-accent2" },
+  { label: "Keywords", icon: <FaKey />, color: "text-accent" },
+  { label: "Optimization", icon: <FaSlidersH />, color: "text-accent2" },
+  { label: "Backlinks", icon: <FaLink />, color: "text-accent" },
+  { label: "On-Page SEO", icon: <FaFileAlt />, color: "text-accent2" },
+  { label: "Off-Page SEO", icon: <FaShareAlt />, color: "text-accent" },
+  { label: "Technical SEO", icon: <FaCogs />, color: "text-accent2" },
+  { label: "Local SEO", icon: <FaMapMarkerAlt />, color: "text-accent" },
+  { label: "Content SEO", icon: <FaFeatherAlt />, color: "text-accent2" },
+  { label: "Mobile SEO", icon: <FaMobileAlt />, color: "text-accent" },
+  { label: "Site Speed", icon: <FaTachometerAlt />, color: "text-accent2" },
+  { label: "Analytics", icon: <FaChartBar />, color: "text-accent" },
 ];
 
 // Row 2: the build and measurement side, moving the other way.
 const devRow: Item[] = [
-  { label: "React", icon: <FaReact />, color: "text-cyan-400" },
-  { label: "TypeScript", icon: <SiTypescript />, color: "text-blue-500" },
-  { label: "Tailwind CSS", icon: <SiTailwindcss />, color: "text-sky-400" },
-  { label: "Core Web Vitals", icon: <FaTachometerAlt />, color: "text-emerald-400" },
-  { label: "Structured Data", icon: <FaSitemap />, color: "text-amber-400" },
-  { label: "Search Console", icon: <FaSearchengin />, color: "text-blue-400" },
-  { label: "Arabic RTL", icon: <FaLanguage />, color: "text-pink-400" },
-  { label: "Accessibility", icon: <FaUniversalAccess />, color: "text-purple-400" },
-  { label: "Clean Code", icon: <FaCode />, color: "text-orange-400" },
+  { label: "React", icon: <FaReact />, color: "text-accent2" },
+  { label: "TypeScript", icon: <SiTypescript />, color: "text-accent" },
+  { label: "Tailwind CSS", icon: <SiTailwindcss />, color: "text-accent2" },
+  { label: "Core Web Vitals", icon: <FaTachometerAlt />, color: "text-accent" },
+  { label: "Structured Data", icon: <FaSitemap />, color: "text-accent2" },
+  { label: "Search Console", icon: <FaSearchengin />, color: "text-accent" },
+  { label: "Arabic RTL", icon: <FaLanguage />, color: "text-accent2" },
+  { label: "Accessibility", icon: <FaUniversalAccess />, color: "text-accent" },
+  { label: "Clean Code", icon: <FaCode />, color: "text-accent2" },
 ];
 
 function Group({ items, hidden = false }: { items: Item[]; hidden?: boolean }) {
