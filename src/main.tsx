@@ -1,19 +1,24 @@
 import { StrictMode } from "react";
-import { createRoot } from "react-dom/client";
-import { HelmetProvider } from "react-helmet-async";
+import { createRoot, hydrateRoot } from "react-dom/client";
+import { BrowserRouter } from "react-router-dom";
 import App from "./App";
 import { ThemeProvider } from "./context/ThemeContext";
 import ErrorBoundary from "./components/ErrorBoundary";
 import "./index.css";
 
-createRoot(document.getElementById("root")!).render(
+const app = (
   <StrictMode>
     <ErrorBoundary>
-      <HelmetProvider>
-        <ThemeProvider>
+      <ThemeProvider>
+        <BrowserRouter>
           <App />
-        </ThemeProvider>
-      </HelmetProvider>
+        </BrowserRouter>
+      </ThemeProvider>
     </ErrorBoundary>
   </StrictMode>
 );
+
+const root = document.getElementById("root")!;
+// Prerendered pages already contain markup: hydrate it. Otherwise (dev server) render from scratch.
+if (root.hasChildNodes()) hydrateRoot(root, app);
+else createRoot(root).render(app);

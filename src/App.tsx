@@ -1,5 +1,5 @@
 import { lazy, Suspense, useEffect } from "react";
-import { BrowserRouter, Route, Routes, useLocation } from "react-router-dom";
+import { Route, Routes, useLocation } from "react-router-dom";
 import Navbar from "./components/Navbar";
 import Footer from "./components/Footer";
 import FloatingButtons from "./components/FloatingButtons";
@@ -29,7 +29,7 @@ function ScrollManager() {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <>
       <ScrollManager />
       <Navbar />
       <main id="main">
@@ -47,6 +47,6 @@ export default function App() {
       </main>
       <Footer />
       <FloatingButtons />
-    </BrowserRouter>
+    </>
   );
 }

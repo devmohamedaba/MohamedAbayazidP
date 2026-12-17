@@ -24,8 +24,9 @@ function siteTokens(): Plugin {
   };
 }
 
-export default defineConfig({
+export default defineConfig(({ isSsrBuild }) => ({
   plugins: [react(), siteTokens()],
+  ssr: { noExternal: ["react-icons"] },
   define: {
     __HAS_CV__: JSON.stringify(hasCv),
   },
@@ -34,11 +35,13 @@ export default defineConfig({
     cssCodeSplit: true,
     rollupOptions: {
       output: {
-        manualChunks: {
-          react: ["react", "react-dom", "react-router-dom"],
-          motion: ["framer-motion"],
-        },
+        manualChunks: isSsrBuild
+          ? undefined
+          : {
+              react: ["react", "react-dom", "react-router-dom"],
+              motion: ["framer-motion"],
+            },
       },
     },
   },
-});
+}));

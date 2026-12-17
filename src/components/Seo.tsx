@@ -1,4 +1,3 @@
-import { Helmet } from "react-helmet-async";
 import { SITE } from "../lib/site";
 
 interface Props {
@@ -9,11 +8,15 @@ interface Props {
   noindex?: boolean;
 }
 
-/** Per-page title, description, canonical and Open Graph tags (runtime; postbuild also bakes them into static HTML). */
+/**
+ * Per-page metadata using React 19's built-in hoisting: <title>, <meta> and <link> rendered
+ * anywhere in the tree are moved into <head> by React. The prerender script (scripts/prerender.mjs)
+ * bakes these same tags into each route's static HTML, so crawlers see them without running JS.
+ */
 export default function Seo({ title, description, path, jsonLd, noindex }: Props) {
   const url = `${SITE.url}${path}`;
   return (
-    <Helmet>
+    <>
       <title>{title}</title>
       <meta name="description" content={description} />
       <link rel="canonical" href={url} />
@@ -23,8 +26,8 @@ export default function Seo({ title, description, path, jsonLd, noindex }: Props
       <meta property="og:url" content={url} />
       <meta name="twitter:title" content={title} />
       <meta name="twitter:description" content={description} />
-      {jsonLd && <script type="application/ld+json">{JSON.stringify(jsonLd)}</script>}
-    </Helmet>
+      {jsonLd && <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />}
+    </>
   );
 }
 
