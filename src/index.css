@@ -3,34 +3,35 @@
 @tailwind utilities;
 
 /* Design tokens (RGB triplets so Tailwind opacity modifiers work) */
-/* Amber on charcoal (dark) / amber on warm ivory (light). --on-accent is the text color placed ON amber surfaces. */
+/* Editorial palette: deep olive on warm cream (light) / pale olive on forest-black (dark).
+   --on-accent is the text color placed ON accent surfaces. */
 :root,
 [data-theme="dark"] {
-  --page: 15 14 12;
-  --card: 24 22 19;
-  --elevated: 34 31 27;
-  --line: 52 47 41;
-  --accent: 245 158 11;
-  --accent2: 163 190 140;
-  --hl: 252 211 77;
-  --ink: 245 241 232;
-  --soft: 176 168 154;
-  --mute: 138 130 117;
-  --on-accent: 20 16 8;
+  --page: 19 22 14;
+  --card: 27 31 20;
+  --elevated: 37 42 28;
+  --line: 58 64 44;
+  --accent: 178 194 118;
+  --accent2: 214 190 140;
+  --hl: 203 214 150;
+  --ink: 244 239 224;
+  --soft: 186 186 162;
+  --mute: 142 144 120;
+  --on-accent: 22 26 12;
 }
 
 [data-theme="light"] {
-  --page: 250 247 240;
-  --card: 255 253 248;
-  --elevated: 243 238 228;
-  --line: 228 220 205;
-  --accent: 180 83 9;
-  --accent2: 63 98 18;
-  --hl: 217 119 6;
-  --ink: 28 25 20;
-  --soft: 87 80 70;
-  --mute: 112 104 92;
-  --on-accent: 255 255 255;
+  --page: 247 242 229;
+  --card: 252 249 240;
+  --elevated: 239 232 213;
+  --line: 222 213 189;
+  --accent: 63 77 38;
+  --accent2: 150 100 40;
+  --hl: 85 102 52;
+  --ink: 30 34 22;
+  --soft: 77 81 62;
+  --mute: 106 108 88;
+  --on-accent: 250 246 232;
 }
 
 html {
