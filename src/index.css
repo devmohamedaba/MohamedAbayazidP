@@ -3,35 +3,35 @@
 @tailwind utilities;
 
 /* Design tokens (RGB triplets so Tailwind opacity modifiers work) */
-/* Editorial palette: deep olive on warm cream (light) / pale olive on forest-black (dark).
+/* Editorial palette: muted burgundy on warm ivory (light) / dusty rose on near-black plum (dark).
    --on-accent is the text color placed ON accent surfaces. */
 :root,
 [data-theme="dark"] {
-  --page: 19 22 14;
-  --card: 27 31 20;
-  --elevated: 37 42 28;
-  --line: 58 64 44;
-  --accent: 178 194 118;
-  --accent2: 214 190 140;
-  --hl: 203 214 150;
-  --ink: 244 239 224;
-  --soft: 186 186 162;
-  --mute: 142 144 120;
-  --on-accent: 22 26 12;
+  --page: 23 17 19;
+  --card: 31 24 26;
+  --elevated: 42 33 36;
+  --line: 66 53 57;
+  --accent: 199 154 163;
+  --accent2: 200 176 140;
+  --hl: 214 175 183;
+  --ink: 245 238 236;
+  --soft: 190 176 178;
+  --mute: 148 134 136;
+  --on-accent: 32 16 20;
 }
 
 [data-theme="light"] {
-  --page: 247 242 229;
-  --card: 252 249 240;
-  --elevated: 239 232 213;
-  --line: 222 213 189;
-  --accent: 63 77 38;
-  --accent2: 150 100 40;
-  --hl: 85 102 52;
-  --ink: 30 34 22;
-  --soft: 77 81 62;
-  --mute: 106 108 88;
-  --on-accent: 250 246 232;
+  --page: 247 243 238;
+  --card: 252 249 245;
+  --elevated: 240 233 225;
+  --line: 224 214 204;
+  --accent: 107 45 58;
+  --accent2: 140 110 70;
+  --hl: 125 52 68;
+  --ink: 42 29 32;
+  --soft: 90 76 78;
+  --mute: 116 102 104;
+  --on-accent: 250 244 240;
 }
 
 html {
