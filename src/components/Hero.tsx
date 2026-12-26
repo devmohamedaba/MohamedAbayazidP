@@ -110,7 +110,7 @@ export default function Hero() {
               </div>
               <div className="relative overflow-hidden rounded-[1.75rem] border-[4px] border-page bg-page">
                 <img
-                  src="/hero.webp"
+                  src="/hero.webp?v=2"
                   alt="Mohamed Abayazid, Front-End Developer and SEO Specialist"
                   width={720}
                   height={925}
