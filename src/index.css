@@ -18,6 +18,9 @@
   --soft: 163 174 194;
   --mute: 112 124 148;
   --on-accent: 8 15 30;
+  --logo-bg: 17 23 36;
+  --logo-line: 96 165 250;
+  --logo-signal: 52 211 153;
 }
 
 [data-theme="light"] {
@@ -32,6 +35,9 @@
   --soft: 71 85 105;
   --mute: 100 116 139;
   --on-accent: 255 255 255;
+  --logo-bg: 37 99 235;
+  --logo-line: 255 255 255;
+  --logo-signal: 110 231 183;
 }
 
 html {

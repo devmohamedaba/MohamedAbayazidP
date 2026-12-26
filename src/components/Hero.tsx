@@ -1,8 +1,14 @@
-import { FaDownload, FaStar, FaWhatsapp } from "react-icons/fa";
+import { FaCheckCircle, FaDownload, FaStar, FaWhatsapp } from "react-icons/fa";
 import { motion, useReducedMotion } from "framer-motion";
 import { credentials } from "../data/content";
 import { CountUp } from "../lib/motion";
 import { CV_URL, HAS_CV, waLink } from "../lib/site";
+
+const certified = [
+  { label: "SEO Specialization · UC Davis", title: "Introduction to Google SEO (Specialization, 3 courses)" },
+  { label: "Technical SEO · LinkedIn Learning", title: "Technical SEO" },
+  { label: "SEO Foundations · NASBA", title: "SEO Foundations" },
+].map((c) => ({ ...c, href: credentials.find((x) => x.title === c.title)?.href }));
 
 const stats = [
   { to: 2, suffix: "+", label: "years building on the web" },
@@ -42,9 +48,29 @@ export default function Hero() {
           </motion.h1>
 
           <motion.p {...fade(0.16)} className="lead">
-            I build the website, then make sure people can find it. Instead of handing fixes to a dev team, I implement
-            structured data, canonical tags and Core Web Vitals directly in React, TypeScript and Tailwind CSS.
+            I help businesses get found on Google. I audit what holds your site back in search, from crawling and indexing
+            to structured data and Core Web Vitals, map keywords to real search intent, then implement the fixes in code
+            myself. You get a clear, prioritized plan and a specialist who ships it.
           </motion.p>
+
+          <motion.div {...fade(0.2)} className="mt-6">
+            <p className="text-xs font-bold uppercase tracking-[0.18em] text-mute">Certified SEO training</p>
+            <ul className="mt-3 flex flex-wrap gap-2">
+              {certified.map((c) => (
+                <li key={c.label}>
+                  <a
+                    href={c.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 rounded-lg border border-line bg-card px-3 py-2 text-xs font-bold text-soft transition hover:border-accent hover:text-ink"
+                  >
+                    <FaCheckCircle className="text-accent2" aria-hidden="true" />
+                    {c.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </motion.div>
 
           <motion.div {...fade(0.24)} className="mt-8 flex flex-wrap gap-3">
             <a href="#journey" className="btn-primary">
@@ -97,7 +123,7 @@ export default function Hero() {
           </div>
           <div className="card absolute -bottom-5 -left-3 flex animate-float items-center gap-2 px-4 py-3 text-sm font-bold shadow-xl sm:-left-8">
             <FaStar className="text-hl" aria-hidden="true" />
-            React · TypeScript · SEO
+            Technical SEO · Audits · Schema
           </div>
         </motion.div>
       </div>
